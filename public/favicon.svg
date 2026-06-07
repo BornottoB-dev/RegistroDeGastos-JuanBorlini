@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Fondo circular con el color primario de la aplicación (#5a7c99) -->
+  <circle cx="256" cy="256" r="240" fill="#5a7c99" />
+  
+  <!-- Borde interno estilo moneda dorada/blanca -->
+  <circle cx="256" cy="256" r="200" fill="none" stroke="#ffffff" stroke-width="18" stroke-dasharray="20 15" opacity="0.8" />
+  
+  <!-- Símbolo del Dólar ($) central y centrado -->
+  <text x="256" y="345" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="280px" font-weight="900" fill="#ffffff" text-anchor="middle">$</text>
+</svg>

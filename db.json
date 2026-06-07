@@ -1,0 +1,81 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "nombre": "Alimentos"
+    },
+    {
+      "id": "2",
+      "nombre": "Transporte"
+    },
+    {
+      "id": "3",
+      "nombre": "Entretenimiento"
+    },
+    {
+      "id": "4",
+      "nombre": "Salud"
+    },
+    {
+      "id": "5",
+      "nombre": "Educación"
+    },
+    {
+      "id": "6",
+      "nombre": "Vivienda"
+    },
+    {
+      "id": "7",
+      "nombre": "Servicios"
+    },
+    {
+      "id": "8",
+      "nombre": "Otros"
+    }
+  ],
+  "gastos": [
+    {
+      "descripcion": "Supermercado",
+      "monto": 35000,
+      "categoriaId": "1",
+      "fecha": "2026-06-03",
+      "id": "2O3xXeyu_w4"
+    },
+    {
+      "descripcion": "Cursos de Programación",
+      "monto": 50000,
+      "categoriaId": "5",
+      "fecha": "2026-05-25",
+      "id": "NlZZDQ59MoQ"
+    },
+    {
+      "descripcion": "Café con medialunas",
+      "monto": 4500,
+      "categoriaId": "1",
+      "fecha": "2026-06-02",
+      "id": "kty3YmI29Ok"
+    },
+    {
+      "descripcion": "Compras varias en la feria",
+      "monto": 20000,
+      "categoriaId": "8",
+      "fecha": "2026-05-25",
+      "id": "BR3Pq83aK94"
+    },
+    {
+      "descripcion": "Remis",
+      "monto": 6000,
+      "categoriaId": "2",
+      "fecha": "2026-06-01",
+      "id": "2dn9mMBfRIg"
+    },
+    {
+      "descripcion": "Gimnasio",
+      "monto": 40000,
+      "categoriaId": "7",
+      "fecha": "2026-06-01",
+      "id": "bGoJz3eZ8Rg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

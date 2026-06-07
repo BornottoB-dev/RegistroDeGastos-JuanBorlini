@@ -1,0 +1,76 @@
+.controles-filtros {
+  background: var(--color-card-bg);
+  border-radius: 12px;
+  padding: 20px 24px;
+  border: 1px solid var(--color-border);
+  margin-bottom: 25px;
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  align-items: center;
+  box-shadow: 0 4px 6px -1px var(--color-shadow), 0 2px 4px -2px var(--color-shadow);
+}
+
+
+.filtro-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.filtro-item label {
+  font-weight: 600;
+  color: var(--color-text);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.filtro-item select {
+  flex: 1;
+  padding: 11px 36px 11px 14px;
+  border: 1px solid var(--color-input-border);
+  border-radius: 8px;
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-input-bg);
+  cursor: pointer;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: var(--color-select-arrow);
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 16px;
+}
+.filtro-item select:hover {
+  border-color: var(--color-primary);
+}
+
+.filtro-item select:focus,
+.filtro-item select:focus-visible {
+  outline: none;
+  border-color: var(--color-primary);
+  background: var(--color-card-bg);
+  box-shadow: 0 0 0 3px var(--color-focus-ring), 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .controles-filtros {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .filtro-item {
+    width: 100%;
+  }
+
+  .filtro-item select {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+

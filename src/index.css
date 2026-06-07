@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Pastel colors for Light theme (Premium Warm Cream & Pastel) */
+  --color-primary: #595e91;       /* Pastel Slate-Indigo */
+  --color-primary-hover: #484c75;
+  --color-secondary: #707785;     /* Soft Charcoal */
+  --color-secondary-hover: #565c69;
+  --color-success: #528265;       /* Pastel Sage Green */
+  --color-danger: #b56565;        /* Pastel Terracotta/Rose */
+  --color-danger-hover: #9c5252;
+  --color-warning: #c68143;       /* Pastel Ochre/Peach */
+  --color-edit: #487e7a;          /* Pastel Teal */
+  --color-edit-hover: #3b6b67;
+  --color-edit-bg: rgba(72, 126, 122, 0.08);
+  --color-edit-border: rgba(72, 126, 122, 0.2);
+  --color-danger-bg: rgba(181, 101, 101, 0.08);
+  --color-danger-border: rgba(181, 101, 101, 0.2);
+
+  /* Light theme backgrounds & shadows */
+  --color-bg: #f4f0e6;            /* Rich warm parchment cream */
+  --color-card-bg: #fdfbf7;       /* Soft alabaster cream cards */
+  --color-text: #302d26;          /* Balanced warm charcoal text */
+  --color-text-light: #706a5e;    /* Balanced warm description text */
+  --color-border: #e4dfd3;        /* Warm paper border */
+  --color-input-bg: #ffffff;
+  --color-input-border: #c8c2b4;  /* Warm input border */
+  --color-badge-bg: #eae5d8;      /* Soft warm badge background */
+  --color-table-header: #faf6ed;  /* Light warm table header */
+  --color-table-hover: #f4f0e6;   /* Same as bg for row hovers */
+  --color-shadow: rgba(36, 41, 51, 0.03);
+  --color-shadow-lg: rgba(36, 41, 51, 0.06);
+  --color-error-bg: #fff5f5;
+  --color-error-border: #ffe3e3;
+  --color-title-gradient: linear-gradient(to right, #302d26, #302d26); /* Solid warm charcoal matching text */
+  --color-select-arrow: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2724%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%23706a5e%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpolyline%20points%3D%276%209%2012%2015%2018%209%27%3E%3C%2Fpolyline%3E%3C%2Fsvg%3E");
+  --color-focus-ring: rgba(89, 94, 145, 0.15); /* Soft desaturated lavender focus ring */
+
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme='dark'] {
+  /* Dark theme overrides with glowing high contrast */
+  --color-primary: #818cf8;       /* Bright Indigo */
+  --color-primary-hover: #a5b4fc;
+  --color-secondary: #94a3b8;
+  --color-secondary-hover: #cbd5e1;
+  --color-success: #34d399;       /* Bright Emerald */
+  --color-danger: #f87171;        /* Bright Red/Rose */
+  --color-danger-hover: #fca5a5;
+  --color-warning: #fb923c;       /* Bright Orange */
+  --color-edit: #2dd4bf;          /* Bright Teal */
+  --color-edit-hover: #5eead4;
+  --color-edit-bg: rgba(45, 212, 191, 0.1);
+  --color-edit-border: rgba(45, 212, 191, 0.25);
+  --color-danger-bg: rgba(248, 113, 113, 0.1);
+  --color-danger-border: rgba(248, 113, 113, 0.25);
+  --color-title-gradient: linear-gradient(135deg, #818cf8 30%, #38bdf8 100%); /* Bright gradient */
+
+  --color-bg: #0b0f19;            /* Extra deep dark slate */
+  --color-card-bg: #151b2c;       /* Dark card background */
+  --color-text: #f8fafc;          /* High contrast text */
+  --color-text-light: #94a3b8;    /* Muted description text */
+  --color-border: #1e293b;        /* Slate 800 */
+  --color-input-bg: #0b0f19;      /* Dark input background */
+  --color-input-border: #334155;  /* Soft input borders */
+  --color-badge-bg: #1e293b;      /* Categories badges */
+  --color-table-header: #151b2c;
+  --color-table-hover: #1e293b;
+  --color-shadow: rgba(0, 0, 0, 0.4);
+  --color-shadow-lg: rgba(0, 0, 0, 0.6);
+  --color-error-bg: rgba(248, 113, 113, 0.15);
+  --color-error-border: rgba(248, 113, 113, 0.3);
+  --color-select-arrow: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2724%27%20height%3D%2724%27%20viewBox%3D%270%200%2024%2024%27%20fill%3D%27none%27%20stroke%3D%27%2394a3b8%27%20stroke-width%3D%272%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpolyline%20points%3D%276%209%2012%2015%2018%209%27%3E%3C%2Fpolyline%3E%3C%2Fsvg%3E");
+  --color-focus-ring: rgba(129, 140, 248, 0.25); /* Glowing indigo focus ring */
+  
+  color-scheme: dark;
+}
+
+[data-theme='dark'] h2 {
+  color: #a5b4fc;
+  background: linear-gradient(135deg, #a5b4fc 30%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+/* Transiciones suaves de tema y estado */
+body,
+.app-container,
+.formulario-container,
+.lista-container,
+.resumen,
+.resumen-item,
+input,
+select,
+button,
+.theme-toggle,
+.btn-agregar,
+.btn-eliminar,
+.categoria-badge,
+.tabla-gastos,
+tr,
+td,
+th,
+label,
+h1,
+h2,
+h3,
+p,
+code,
+.filtro-categorias {
+  transition: background-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), 
+              color 0.25s cubic-bezier(0.4, 0, 0.2, 1), 
+              border-color 0.25s cubic-bezier(0.4, 0, 0.2, 1), 
+              box-shadow 0.25s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+code {
+  font-family: 'Courier New', monospace;
+  background: #f5f5f5;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 0.9em;
+  color: #c9594f;
+}
+
+/* Disable default browser focus outline on click (we use custom box-shadow instead) */
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+}
+
+/* Focus states para accesibilidad (teclado) */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d0d0d0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b0b0b0;
+}
